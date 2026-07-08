@@ -1,75 +1,66 @@
-# Hi, I'm Amirreza Izadyar
+# Hi, I'm Amirreza Izadyar 👋
 
-Junior Laravel/PHP Developer focused on CRM systems and business web applications.
+### 🚀 Full-Stack Laravel, React & AI Web Developer | SaaS & Backend Architecture
 
-I build practical web applications using Laravel, PHP, authentication, role-based access control, CRUD operations, database migrations, seeders, Docker, and Git/GitHub workflows.
+[![Laravel](https://img.shields.io/badge/Laravel-11.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![React](https://img.shields.io/badge/React-18.x-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+[![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)](https://inertiajs.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![PHP](https://img.shields.io/badge/PHP-8.3-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Groq AI](https://img.shields.io/badge/Groq_AI-Llama_3.1-F55036?style=for-the-badge&logo=openai&logoColor=white)](https://groq.com/)
 
----
-
-## Featured Project
-
-### Simple CRM — Laravel Portfolio Project
-
-A practical CRM application built with Laravel for managing customers, leads, tasks, user roles, permissions, ownership rules, and activity logs.
-
-**Live Demo:**  
-https://simple-crm-9uup.onrender.com
-
-**Repository:**  
-https://github.com/izadyar-amirreza/simple-crm
-
-### Main Features
-
-- Authentication
-- Admin and Sales roles
-- Role-Based Access Control
-- Ownership-based access rules
-- Customer management
-- Lead management
-- Task management
-- Soft deletes
-- Trash and restore functionality
-- Activity logs
-- Search and filtering
-- Seeded demo data
-- Docker-based deployment
-- Render deployment
+I am a results-driven Web Developer specializing in building enterprise-grade SaaS platforms, modern monolith SPAs, and integrating real-time **Large Language Models (LLMs)** into practical business workflows. Passionate about clean backend architecture, asynchronous queue processing, and creating responsive dark-mode web experiences.
 
 ---
 
-## Tech Stack
+## 🔥 Featured Projects
 
-- PHP
-- Laravel
-- MySQL / SQLite
-- Docker
-- Laravel Sail
-- Pest
-- GitHub Actions
-- Git / GitHub
-- Vite
-- Tailwind CSS
-- JavaScript basics
+### 🤖 1. [SupportFlow AI — Enterprise AI Helpdesk & RAG Platform](https://github.com/izadyar-amirreza/supportflow-ai)
+A modern, multi-tenant customer support ticketing SaaS designed to supercharge support teams using LLMs (Llama 3.1 via Groq Cloud API).
+* **🌐 Live Demo:** [https://supportflow-ai-vfqy.onrender.com](https://supportflow-ai-vfqy.onrender.com) *(Demo Account: `demo@supportflow.ai` | Pass: `demo123456`)*
+* **✨ Highlights:**
+  * **Autonomous AI Triage:** Real-time customer sentiment detection (`ANGRY`/`URGENT`), automatic priority escalation, and smart tagging.
+  * **RAG Co-Pilot:** Dynamically injects internal Knowledge Base documents into LLM context to draft accurate, policy-compliant replies.
+  * **Resilient Architecture:** Built with Laravel Service Containers, custom interface bindings (`AiProvider`), background Queues, and defensive exception handling.
+  * **Modern SPA UI:** Built with React 18, Inertia.js, and Tailwind CSS featuring full Role-Based Access Control (RBAC).
 
 ---
 
-## Currently Improving
-
-- Advanced Laravel
-- REST API development
-- PostgreSQL
-- Docker deployment
-- Testing with Pest
-- English communication for international jobs
-
----
-
-## Career Goal
-
-I am looking for Junior Laravel Developer, PHP Developer, Backend Developer, or Web Developer opportunities, especially remote or relocation-friendly roles.
+### 💼 2. [Simple CRM — Customer Relationship Management Web App](https://github.com/izadyar-amirreza/simple-crm)
+A full-stack, responsive CRM web application built for managing customers, sales leads, tasks, and granular user permissions.
+* **🌐 Live Demo:** [https://simple-crm-9uup.onrender.com](https://simple-crm-9uup.onrender.com)
+* **✨ Highlights:**
+  * Implemented secure authentication, Admin/Sales role views, and ownership-based authorization rules.
+  * Features dynamic search/filtering interfaces, activity audit logging, and soft delete (trash/restore) data management pipelines.
+  * Automated frontend asset bundling with Vite & Tailwind CSS, containerized and deployed smoothly via Docker on Render Cloud.
 
 ---
 
-## Contact
+## 🛠️ Technical Skills & Architecture
 
-GitHub: https://github.com/izadyar-amirreza
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Backend Engineering** | PHP 8.3, Laravel 11, Service Containers, Dependency Injection, Asynchronous Queues/Jobs, RESTful APIs, RBAC, Pest PHP |
+| **Frontend UI/UX** | React 18, Inertia.js, Tailwind CSS, Vite, HTML5, CSS3, JavaScript (ES6+), Monolith SPA Architecture |
+| **AI & Cloud APIs** | Groq Cloud API, Llama 3.1, Prompt Engineering (Structured JSON Schema), RAG (Retrieval-Augmented Generation) |
+| **Databases & DevOps** | PostgreSQL, MySQL, SQLite, Eloquent ORM, Schema Design, Docker, Render Cloud Platform, Git, GitHub Actions (CI/CD) |
+
+---
+
+## 🎯 Career Goals & What I'm Looking For
+
+I am actively seeking **Full-Stack (Laravel/React)**, **Backend PHP/Laravel**, or **REST API Developer** opportunities. 
+* 🌍 **Location:** Based in Iran — Available for **Remote roles worldwide** and open to **Relocation within Europe** (requiring visa sponsorship for on-site roles).
+* 💬 **Communication:** Comfortable collaborating in asynchronous, text-driven remote team environments with strong technical documentation skills.
+
+---
+
+## 📫 Let's Connect!
+
+* **📧 Email:** `izadyaramirreza0@gmail.com`
+* **💼 LinkedIn:** [linkedin.com/in/amirreza-izadyar-413625266](https://linkedin.com/in/amirreza-izadyar-413625266)
+* **💻 GitHub:** [github.com/izadyar-amirreza](https://github.com/izadyar-amirreza)
+
+*⭐️ Feel free to check out my repositories or reach out if you want to discuss AI integrations in modern web apps!*
