@@ -17,7 +17,18 @@ I am a results-driven Web Developer specializing in building enterprise-grade Sa
 
 ## 🔥 Featured Projects
 
-### 🤖 1. [SupportFlow AI — Enterprise AI Helpdesk & RAG Platform](https://github.com/izadyar-amirreza/supportflow-ai)
+### 🤖 1. [agenticflow-ai — Autonomous AI Support Agent & Ticketing Platform](https://github.com/izadyar-amirreza/agenticflow-ai)
+A modern customer support ticketing SaaS powered by Laravel 11, React (Inertia.js), and Groq LLM with real-time broadcasting, Base64 storage, and human takeover capabilities.
+* **🌐 Live Demo:** [https://agentflow-ai-px0s.onrender.com](https://agentflow-ai-px0s.onrender.com)
+* **✨ Highlights:**
+  * **Autonomous AI Response:** Integrates Groq API for immediate context-aware support replies.
+  * **Human Takeover & Real-Time:** Automatically stops AI responses once an admin replies; handles live WebSocket events.
+  * **Resilient Media Storage:** Encodes image attachments to Base64 within PostgreSQL to prevent storage volatility on cloud platforms.
+  * **Modern SPA UI:** Built using Inertia.js, React 18, and Tailwind CSS with full dark-mode interface.
+
+---
+
+### 🛡️ 2. [SupportFlow AI — Enterprise AI Helpdesk & RAG Platform](https://github.com/izadyar-amirreza/supportflow-ai)
 A modern, multi-tenant customer support ticketing SaaS designed to supercharge support teams using LLMs (Llama 3.1 via Groq Cloud API).
 * **🌐 Live Demo:** [https://supportflow-ai-vfqy.onrender.com](https://supportflow-ai-vfqy.onrender.com) *(Demo Account: `demo@supportflow.ai` | Pass: `demo123456`)*
 * **✨ Highlights:**
@@ -28,7 +39,7 @@ A modern, multi-tenant customer support ticketing SaaS designed to supercharge s
 
 ---
 
-### 💼 2. [Simple CRM — Customer Relationship Management Web App](https://github.com/izadyar-amirreza/simple-crm)
+### 💼 3. [Simple CRM — Customer Relationship Management Web App](https://github.com/izadyar-amirreza/simple-crm)
 A full-stack, responsive CRM web application built for managing customers, sales leads, tasks, and granular user permissions.
 * **🌐 Live Demo:** [https://simple-crm-9uup.onrender.com](https://simple-crm-9uup.onrender.com)
 * **✨ Highlights:**
