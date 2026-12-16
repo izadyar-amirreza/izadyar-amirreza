@@ -34,7 +34,7 @@ An asynchronous, OpenAI-compatible AI Proxy Gateway built with Python, FastAPI, 
 
 ### 🤖 2. [agenticflow-ai — Autonomous AI Support Agent & Ticketing Platform](https://github.com/izadyar-amirreza/agenticflow-ai)
 A modern customer support ticketing SaaS powered by Laravel 11, React (Inertia.js), and Groq LLM with real-time broadcasting, Base64 storage, and human takeover capabilities.
-- **🌐 Live Demo:** [https://agentflow-ai-px0s.onrender.com](https://agentflow-ai-px0s.onrender.com)
+- **🌐 Live Demo:** [https://agentflow-ai-px0s.onrender.com](https://agentflow-ai-px0s.onrender.com) *(Customer: `user@demo.com` / `password123` · Admin: `admin@demo.com` / `password123`)*
 - **✨ Highlights:**
   - **Autonomous AI Response:** Integrates Groq API for immediate context-aware support replies.
   - **Human Takeover & Real-Time:** Automatically stops AI responses once an admin replies; handles live WebSocket events.
@@ -45,7 +45,7 @@ A modern customer support ticketing SaaS powered by Laravel 11, React (Inertia.j
 
 ### 🛡️ 3. [SupportFlow AI — Enterprise AI Helpdesk & RAG Platform](https://github.com/izadyar-amirreza/supportflow-ai)
 A modern, multi-tenant customer support ticketing SaaS designed to supercharge support teams using LLMs (Llama 3.1 via Groq Cloud API).
-- **🌐 Live Demo:** [https://supportflow-ai-vfqy.onrender.com](https://supportflow-ai-vfqy.onrender.com) *(Demo Account: `demo@supportflow.ai` | Pass: `demo123456`)*
+- **🌐 Live Demo:** [https://supportflow-ai-vfqy.onrender.com](https://supportflow-ai-vfqy.onrender.com) *(Demo Account: `demo@supportflow.ai` / `demo123456`)*
 - **✨ Highlights:**
   - **Autonomous AI Triage:** Real-time customer sentiment detection (`ANGRY`/`URGENT`), automatic priority escalation, and smart tagging.
   - **RAG Co-Pilot:** Dynamically injects internal Knowledge Base documents into LLM context to draft accurate, policy-compliant replies.
@@ -56,7 +56,7 @@ A modern, multi-tenant customer support ticketing SaaS designed to supercharge s
 
 ### 💼 4. [Simple CRM — Customer Relationship Management Web App](https://github.com/izadyar-amirreza/simple-crm)
 A full-stack, responsive CRM web application built for managing customers, sales leads, tasks, and granular user permissions.
-- **🌐 Live Demo:** [https://simple-crm-9uup.onrender.com](https://simple-crm-9uup.onrender.com)
+- **🌐 Live Demo:** [https://simple-crm-9uup.onrender.com](https://simple-crm-9uup.onrender.com) *(Admin: `admin@example.com` / `Admin@123456` · Sales: `sales@example.com` / `Sales@123456`)*
 - **✨ Highlights:**
   - Implemented secure authentication, Admin/Sales role views, and ownership-based authorization rules.
   - Features dynamic search/filtering interfaces, activity audit logging, and soft delete (trash/restore) data management pipelines.
